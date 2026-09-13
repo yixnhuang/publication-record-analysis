@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Georgia, serif" font-size="12">
+<title>Primary topic share across the seven journals</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="62" y1="424.0" x2="700" y2="424.0" stroke="#e6e6e6"/>
+<text x="54" y="428.0" text-anchor="end" fill="#555">0%</text>
+<line x1="62" y1="292.7" x2="700" y2="292.7" stroke="#e6e6e6"/>
+<text x="54" y="296.7" text-anchor="end" fill="#555">5%</text>
+<line x1="62" y1="161.3" x2="700" y2="161.3" stroke="#e6e6e6"/>
+<text x="54" y="165.3" text-anchor="end" fill="#555">10%</text>
+<line x1="62" y1="30.0" x2="700" y2="30.0" stroke="#e6e6e6"/>
+<text x="54" y="34.0" text-anchor="end" fill="#555">15%</text>
+<text x="62.0" y="444" text-anchor="middle" fill="#555">2016</text>
+<text x="203.8" y="444" text-anchor="middle" fill="#555">2018</text>
+<text x="345.6" y="444" text-anchor="middle" fill="#555">2020</text>
+<text x="487.3" y="444" text-anchor="middle" fill="#555">2022</text>
+<text x="629.1" y="444" text-anchor="middle" fill="#555">2024</text>
+<text x="700.0" y="444" text-anchor="middle" fill="#555">2025</text>
+<path d="M62.0,375.7 L132.9,370.1 L203.8,345.7 L274.7,342.7 L345.6,388.9 L416.4,378.2 L487.3,366.6 L558.2,338.4 L629.1,317.4 L700.0,321.1" fill="none" stroke="#00808a" stroke-width="2"/>
+<path d="M62.0,213.2 L132.9,265.4 L203.8,294.4 L274.7,280.0 L345.6,276.0 L416.4,305.8 L487.3,319.3 L558.2,303.1 L629.1,326.5 L700.0,334.2" fill="none" stroke="#c77c17" stroke-width="2"/>
+<path d="M62.0,186.8 L132.9,243.2 L203.8,181.9 L274.7,219.6 L345.6,207.6 L416.4,221.6 L487.3,207.0 L558.2,202.6 L629.1,199.4 L700.0,200.1" fill="none" stroke="#d1495b" stroke-width="2"/>
+<path d="M62.0,208.8 L132.9,236.8 L203.8,189.2 L274.7,217.3 L345.6,168.7 L416.4,184.7 L487.3,181.5 L558.2,190.4 L629.1,259.5 L700.0,241.4" fill="none" stroke="#2a9d3f" stroke-width="2"/>
+<path d="M62.0,265.9 L132.9,230.5 L203.8,247.9 L274.7,219.6 L345.6,168.7 L416.4,190.6 L487.3,204.5 L558.2,202.6 L629.1,283.4 L700.0,300.9" fill="none" stroke="#8a4fbd" stroke-width="2"/>
+<path d="M62.0,160.5 L132.9,176.6 L203.8,125.6 L274.7,152.3 L345.6,161.3 L416.4,130.0 L487.3,115.1 L558.2,118.4 L629.1,171.1 L700.0,220.2" fill="none" stroke="#0b6fb4" stroke-width="2"/>
+<text x="709.0" y="334.2" fill="#c77c17">Robotic Locomotion and Control (3%)</text>
+<text x="709.0" y="320.2" fill="#00808a">Modular Robots and Swarm Intelli... (4%)</text>
+<text x="709.0" y="300.9" fill="#8a4fbd">Soft Robotics and Applications (5%)</text>
+<text x="709.0" y="241.4" fill="#2a9d3f">Robot Manipulation and Learning (7%)</text>
+<text x="709.0" y="220.2" fill="#0b6fb4">Robotics and Sensor-Based Locali... (8%)</text>
+<text x="709.0" y="200.1" fill="#d1495b">Robotic Path Planning Algorithms (9%)</text>
+<text x="62" y="460" fill="#777" font-size="11">Share of works whose highest-scoring OpenAlex topic is the one named. The labels are OpenAlex's classification, not the field's own.</text>
+</svg>

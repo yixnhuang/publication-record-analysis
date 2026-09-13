@@ -1,0 +1,16 @@
+venue_a,venue_b,shared_authors,authors_a,authors_b,jaccard
+ra-l,t-ro,2909,23383,5400,0.1124
+ijrr,t-ro,759,2841,5400,0.1014
+auro,ijrr,365,2230,2841,0.0776
+auro,t-ro,471,2230,5400,0.0658
+ijrr,ra-l,1419,2841,23383,0.0572
+science-robotics,t-ro,476,3911,5400,0.0539
+ijrr,science-robotics,295,2841,3911,0.0457
+ra-l,science-robotics,1006,23383,3911,0.0383
+auro,ra-l,923,2230,23383,0.0374
+jfr,t-ro,362,4811,5400,0.0368
+auro,jfr,244,2230,4811,0.0359
+jfr,ra-l,973,4811,23383,0.0357
+ijrr,jfr,258,2841,4811,0.0349
+auro,science-robotics,141,2230,3911,0.0235
+jfr,science-robotics,161,4811,3911,0.0188

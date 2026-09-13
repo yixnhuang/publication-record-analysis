@@ -1,0 +1,27 @@
+Copyright (c) 2026 Yixuan Huang. All rights reserved.
+
+This repository and its source code are provided for viewing and reference
+purposes only. They are not open source and are not provided as a template.
+
+Unless I give prior written permission, you may not copy, modify, redistribute,
+republish, commercially use, or create derivative works from this repository,
+its source code, its figures, its tables, or any substantial portion of them.
+
+Reading the code, running it against the public APIs it names, and citing the
+findings with attribution are permitted.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED.
+
+---
+
+The data this repository analyses is not mine and is not covered by the above.
+It comes from two public sources:
+
+  OpenAlex   https://openalex.org   released under CC0
+  Crossref   https://crossref.org   metadata released under CC0
+
+Neither is redistributed here. The repository stores only counts and summaries
+derived from them, and the fetched responses are excluded by .gitignore.
+
+Contact: yixhuang@umich.edu

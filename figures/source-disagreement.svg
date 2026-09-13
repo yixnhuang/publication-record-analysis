@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Georgia, serif" font-size="12">
+<title>OpenAlex against Crossref, same venue and year</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="62" y1="424.0" x2="700" y2="424.0" stroke="#e6e6e6"/>
+<text x="54" y="428.0" text-anchor="end" fill="#555">+0%</text>
+<line x1="62" y1="345.2" x2="700" y2="345.2" stroke="#e6e6e6"/>
+<text x="54" y="349.2" text-anchor="end" fill="#555">+10%</text>
+<line x1="62" y1="266.4" x2="700" y2="266.4" stroke="#e6e6e6"/>
+<text x="54" y="270.4" text-anchor="end" fill="#555">+20%</text>
+<line x1="62" y1="187.6" x2="700" y2="187.6" stroke="#e6e6e6"/>
+<text x="54" y="191.6" text-anchor="end" fill="#555">+30%</text>
+<line x1="62" y1="108.8" x2="700" y2="108.8" stroke="#e6e6e6"/>
+<text x="54" y="112.8" text-anchor="end" fill="#555">+40%</text>
+<line x1="62" y1="30.0" x2="700" y2="30.0" stroke="#e6e6e6"/>
+<text x="54" y="34.0" text-anchor="end" fill="#555">+50%</text>
+<text x="62.0" y="444" text-anchor="middle" fill="#555">2016</text>
+<text x="203.8" y="444" text-anchor="middle" fill="#555">2018</text>
+<text x="345.6" y="444" text-anchor="middle" fill="#555">2020</text>
+<text x="487.3" y="444" text-anchor="middle" fill="#555">2022</text>
+<text x="629.1" y="444" text-anchor="middle" fill="#555">2024</text>
+<text x="700.0" y="444" text-anchor="middle" fill="#555">2025</text>
+<path d="M62.0,424.0 L132.9,424.0 L203.8,424.0 L274.7,424.0 L345.6,424.0 L416.4,424.0 L487.3,424.0 L558.2,424.0 L629.1,424.0 L700.0,424.0" fill="none" stroke="#8a4fbd" stroke-width="2"/>
+<path d="M62.0,406.9 L132.9,407.8 L203.8,424.0 L274.7,431.4 L345.6,407.9 L416.4,453.7 L487.3,424.0 L558.2,424.0 L629.1,424.0 L700.0,424.0" fill="none" stroke="#2a9d3f" stroke-width="2"/>
+<path d="M62.0,392.9 L132.9,394.1 L203.8,424.0 L274.7,413.6 L345.6,397.3 L416.4,446.5 L487.3,424.0 L558.2,424.0 L629.1,424.0 L700.0,424.0" fill="none" stroke="#00808a" stroke-width="2"/>
+<path d="M62.0,231.6 L132.9,367.5 L203.8,485.6 L274.7,393.2 L345.6,409.3 L416.4,342.1 L487.3,458.9 L558.2,347.5 L629.1,431.1 L700.0,429.0" fill="none" stroke="#0b6fb4" stroke-width="2"/>
+<path d="M62.0,317.9 L132.9,391.6 L203.8,377.9 L274.7,375.4 L345.6,267.4 L416.4,170.1 L487.3,522.9 L558.2,463.8 L629.1,455.5 L700.0,534.2" fill="none" stroke="#d1495b" stroke-width="2"/>
+<path d="M62.0,63.4 L132.9,255.8 L203.8,415.2 L274.7,424.0 L345.6,424.0 L416.4,424.0 L487.3,424.0 L558.2,424.0 L629.1,424.0 L700.0,438.2" fill="none" stroke="#c77c17" stroke-width="2"/>
+<text x="709.0" y="534.2" fill="#d1495b">t-ro (-14%)</text>
+<text x="709.0" y="438.2" fill="#c77c17">jfr (-2%)</text>
+<line x1="703.0" y1="429.0" x2="707.0" y2="420.2" stroke="#0b6fb4" stroke-width="0.8"/>
+<text x="709.0" y="424.2" fill="#0b6fb4">ra-l (-1%)</text>
+<line x1="703.0" y1="424.0" x2="707.0" y2="406.2" stroke="#8a4fbd" stroke-width="0.8"/>
+<text x="709.0" y="410.2" fill="#8a4fbd">science-robotics (+0%)</text>
+<line x1="703.0" y1="424.0" x2="707.0" y2="392.2" stroke="#2a9d3f" stroke-width="0.8"/>
+<text x="709.0" y="396.2" fill="#2a9d3f">ijrr (+0%)</text>
+<line x1="703.0" y1="424.0" x2="707.0" y2="378.2" stroke="#00808a" stroke-width="0.8"/>
+<text x="709.0" y="382.2" fill="#00808a">auro (+0%)</text>
+<text x="62" y="460" fill="#777" font-size="11">OpenAlex count minus Crossref count, as a percentage of Crossref. Zero means two independently built indexes agree.</text>
+</svg>

@@ -1,0 +1,34 @@
+venue,title,records
+auro,risk-averse traversal of graphs with stochastic and correlated edge costs for safe global planetary mobility,2
+ijrr,a certifiably correct algorithm for generalized robot-world and hand-eye calibration,2
+ijrr,situationally-aware dynamics learning,2
+ra-l,super-lio: a robust and efficient lidar-inertial odometry system with a compact mapping strategy,2
+ra-l,pa-mppi: perception-aware model predictive path integral control for quadrotor navigation in unknown environments,2
+ra-l,arboids: adaptive residual reinforcement learning with boids model for cooperative multi-usv target defense,2
+ra-l,surgraw: multi-agent workflow with chain of thought reasoning for robotic surgical video analysis,2
+ra-l,dynamic-icp: doppler-aware iterative closest point registration for dynamic scenes,2
+ra-l,omni-livo: robust rgb-colored multi-camera visual-inertial-lidar odometry via photometric migration and esikf fusion,2
+ra-l,radargaussiandet3d: gaussian representation-based real-time 3d object detection with 4d automotive radars,2
+ra-l,on your own: pro-level autonomous drone racing in uninstrumented arenas,2
+ra-l,certified coil geometry learning for short-range magnetic actuation and spacecraft docking application,2
+ra-l,"grand: guidance, rebalancing, and assignment for networked dispatch in multi-agent path finding",2
+ra-l,rethinking transparent object grasping: depth completion with monocular depth estimation and instance mask,2
+ra-l,foldnet: learning generalizable closed-loop policy for garment folding via keypoint-driven asset and demonstration synthesis,2
+ra-l,vs-graphs: tightly coupling visual slam and 3d scene graphs exploiting hierarchical scene understanding,2
+ra-l,where did i leave my glasses? open-vocabulary semantic exploration in real-world semi-static environments,2
+ra-l,distributionally robust acceleration control barrier filter for efficient uav obstacle avoidance,2
+ra-l,neuro-symbolic generation of explanations for robot policies with weighted signal temporal logic,2
+ra-l,an anatomy-aware shared control approach for assisted teleoperation of lung ultrasound examinations,2
+ra-l,fast task planning with neuro-symbolic relaxation,2
+ra-l,human-exoskeleton kinematic calibration to improve hand tracking for dexterous teleoperation,2
+ra-l,pretraining in actor-critic reinforcement learning for locomotion,2
+ra-l,react3d: recovering articulations for interactive physical 3d scenes,2
+ra-l,event-grounding graph: unified spatio-temporal scene graph from robotic observations,2
+science-robotics,new materials for next-generation robots,2
+t-ro,probabilistic modeling and control for multi-uav search over uneven terrain,2
+t-ro,dreamwaq++: obstacle-aware quadrupedal locomotion with resilient multimodal reinforcement learning,2
+t-ro,ia-tigris: an incremental and adaptive sampling-based planner for online informative path planning,2
+t-ro,filmbot: a high-speed soft parallel robotic micromanipulator,2
+t-ro,unilgl: learning uniform place recognition for fov-limited/panoramic lidar global localization,2
+t-ro,low-latency event-based velocimetry for quadrotor control in a narrow pipe,2
+t-ro,uncertainty quantification for visual object pose estimation: s-lemma ellipsoidal bounds,2

@@ -1,0 +1,70 @@
+{
+  "_comment": [
+    "The venues this scan covers, as OpenAlex source ids.",
+    "Conferences are absent on purpose: in OpenAlex, ICRA and IROS are split",
+    "across one source record per year, CoRL returns 143 works and RSS returns",
+    "29 plus a duplicate record differing only in capitalisation. None of those",
+    "is a usable venue identity. Journals each resolve to a single source with a",
+    "stable ISSN, which is why the scan starts here. Measured 2026-09-12.",
+    "t-ra is the predecessor of t-ro: the same line renamed in 2004, and the",
+    "reason 'how many papers does T-RO have' has no single answer."
+  ],
+  "venues": [
+    {
+      "key": "ra-l",
+      "name": "IEEE Robotics and Automation Letters",
+      "source_id": "S4210169774",
+      "issn": "2377-3766",
+      "founded": 2016,
+      "why": "Founded 2016 and now the largest by volume; the growth story."
+    },
+    {
+      "key": "t-ro",
+      "name": "IEEE Transactions on Robotics",
+      "source_id": "S144620930",
+      "issn": "1552-3098",
+      "founded": 2004,
+      "why": "The flagship transactions."
+    },
+    {
+      "key": "t-ra",
+      "name": "IEEE Transactions on Robotics and Automation",
+      "source_id": "S116420536",
+      "issn": "1042-296X",
+      "founded": 1989,
+      "why": "Predecessor of t-ro, renamed in 2004. Included to make the identity break visible rather than to hide it."
+    },
+    {
+      "key": "ijrr",
+      "name": "The International Journal of Robotics Research",
+      "source_id": "S73484101",
+      "issn": "0278-3649",
+      "founded": 1982,
+      "why": "The oldest of the set."
+    },
+    {
+      "key": "science-robotics",
+      "name": "Science Robotics",
+      "source_id": "S4210213233",
+      "issn": "2470-9476",
+      "founded": 2016,
+      "why": "Founded the same year as RA-L, with the opposite selectivity."
+    },
+    {
+      "key": "jfr",
+      "name": "Journal of Field Robotics",
+      "source_id": "S151299380",
+      "issn": "1556-4959",
+      "founded": 2006,
+      "why": "Field robotics, a distinct community from the rest."
+    },
+    {
+      "key": "auro",
+      "name": "Autonomous Robots",
+      "source_id": "S144091109",
+      "issn": "0929-5593",
+      "founded": 1994,
+      "why": "A second long-running journal, to separate age effects from venue effects."
+    }
+  ]
+}
